@@ -1,0 +1,104 @@
+/* Skip to Main Content Link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000000;
+    color: #ffffff;
+    padding: 8px 16px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Comment out existing li styles if any */
+/* li {
+    some style here;
+} */
+
+/* Nav Styles */
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+
+/* Image inside Nav */
+nav img {
+    width: 10%;
+}
+
+/* Grid Class - two columns, 40% each */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+    column-gap: 20px;
+    background-color: #e8f4f8;
+    padding: 20px;
+}
+
+/* Images inside Grid */
+.grid img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Flex Class */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #fef9e6;
+    padding: 20px;
+}
+
+/* Flex Items */
+.flex-item {
+    margin: 10px;
+    text-align: center;
+}
+
+.flex-item img {
+    width: 200px;
+    border-radius: 8px;
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+main {
+    padding: 20px;
+    min-height: 400px;
+}
